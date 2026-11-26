@@ -1,0 +1,98 @@
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "version": 1,
+  "cli": {
+    "packageManager": "npm",
+    "analytics": false
+  },
+  "newProjectRoot": "projects",
+  "projects": {
+    "lite-store": {
+      "projectType": "library",
+      "root": "projects/lite-store",
+      "sourceRoot": "projects/lite-store/src",
+      "prefix": "lib",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:ng-packagr",
+          "options": {
+            "project": "projects/lite-store/ng-package.json"
+          },
+          "configurations": {
+            "production": {
+              "tsConfig": "projects/lite-store/tsconfig.lib.prod.json"
+            },
+            "development": {
+              "tsConfig": "projects/lite-store/tsconfig.lib.json"
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "test": {
+          "builder": "@angular/build:unit-test",
+          "options": {
+            "tsConfig": "projects/lite-store/tsconfig.spec.json"
+          }
+        }
+      }
+    },
+    "ngx-fullscreen": {
+      "projectType": "library",
+      "root": "projects/ngx-fullscreen",
+      "sourceRoot": "projects/ngx-fullscreen/src",
+      "prefix": "lib",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:ng-packagr",
+          "options": {
+            "project": "projects/ngx-fullscreen/ng-package.json"
+          },
+          "configurations": {
+            "production": {
+              "tsConfig": "projects/ngx-fullscreen/tsconfig.lib.prod.json"
+            },
+            "development": {
+              "tsConfig": "projects/ngx-fullscreen/tsconfig.lib.json"
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "test": {
+          "builder": "@angular/build:unit-test",
+          "options": {
+            "tsConfig": "projects/ngx-fullscreen/tsconfig.spec.json"
+          }
+        }
+      }
+    },
+    "ngx-pagevisibility": {
+      "projectType": "library",
+      "root": "projects/ngx-pagevisibility",
+      "sourceRoot": "projects/ngx-pagevisibility/src",
+      "prefix": "lib",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:ng-packagr",
+          "options": {
+            "project": "projects/ngx-pagevisibility/ng-package.json"
+          },
+          "configurations": {
+            "production": {
+              "tsConfig": "projects/ngx-pagevisibility/tsconfig.lib.prod.json"
+            },
+            "development": {
+              "tsConfig": "projects/ngx-pagevisibility/tsconfig.lib.json"
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "test": {
+          "builder": "@angular/build:unit-test",
+          "options": {
+            "tsConfig": "projects/ngx-pagevisibility/tsconfig.spec.json"
+          }
+        }
+      }
+    }
+  }
+}
